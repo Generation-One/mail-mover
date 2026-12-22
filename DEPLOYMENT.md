@@ -38,10 +38,10 @@ Set these environment variables in your deployment system:
 
 ```bash
 HOST_1=imap.mail.me.com
-USER_1=sent@me.com
+USER_1=user@example.com
 PASSWORD_1=your-app-password
 HOST_2=imap.gmail.com
-USER_2=frank@generation.one
+USER_2=destination@example.com
 PASSWORD_2=your-gmail-app-password
 SYNC_MODE=idle
 DATE_FILTER_DAYS=30
